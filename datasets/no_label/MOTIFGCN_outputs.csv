@@ -1,0 +1,6 @@
+dataset,node_num,method,embedding_dim,NMI,ARI,Modularity
+jazz,198,motif,32,0.4425,2,aa
+power,4941,motif,128,0.9516,35,aa
+GrQc,5242,motif,128,0.8456,44,aa
+lesmis,77,motif,32,0.5814,4,aa
+PGP,10681,motif,128,0.6358,19,aa

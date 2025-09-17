@@ -1,0 +1,8 @@
+dataset,node_num,method,embedding_dim,NMI,ARI,Modularity,remove_prob
+football,115,motif,32,0.9269,0.8893,0.601
+dataset,node_num,method,embedding_dim,NMI,ARI,Modularity,remove_prob
+football,115,motif,32,0.9269,0.8893,0.601
+dataset,node_num,method,embedding_dim,NMI,ARI,Modularity,remove_prob
+football,115,motif,32,0.9181,0.8804,0.5924
+dataset,node_num,method,embedding_dim,NMI,ARI,Modularity,remove_prob
+football,115,motif,32,0.9181,0.8804,0.5924
