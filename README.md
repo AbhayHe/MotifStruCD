@@ -1,6 +1,6 @@
 # MotifStruCD
 
-A two-stage community detection framework integrating motif analysis and structural optimization.
+A Two-Stage Approach for Community Detection via Motif Frequency Analysis and Structural Optimization.
 
 
 
@@ -21,13 +21,6 @@ MotifStruCD solves this with a two-stage framework:
 * Preserves node walk structural characteristics for better node/community distinction
 * Strong robustness against noise or structural perturbations
 * Validated on 18 datasets with up to 10.87% Q-value (modularity) improvement
-
-
-
-## Quick Start# Clone repo
-
-git clone https://github.com/AbhayHe/Wasserstein2vec.git
-cd Wasserstein2vec
 
 # Install dependencies
 
